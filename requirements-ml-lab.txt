@@ -1,0 +1,6 @@
+streamlit
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost  # optional: enables XGBoost regression and classification benchmarks
